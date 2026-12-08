@@ -1,0 +1,1 @@
+{"dependencies":{"viem":"^2.21.0"},"description":"AgentPay — autonomous invoicing agent on QDay Aevum: issue invoices, pay gaslessly via EIP-3009 + relayer, reconcile Paid events with amount verification.","name":"agentpay","private":true,"scripts":{"reconcile":"node agent.mjs reconcile","run":"node agent.mjs run"},"type":"module","version":"1.0.0"}
