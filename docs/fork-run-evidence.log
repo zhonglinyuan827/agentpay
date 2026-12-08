@@ -1,0 +1,21 @@
+AgentPay on chain 440050 via http://127.0.0.1:8555
+Checkout 0x5b0f0b3EBf02356880500BE139B76C3dCD3CcDaA | token 0x456569838f1d43009A91ebA4263147Afd7233483 | merchant 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 | Relayer 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer tUSD8 balance: 100
+Invoices issued:
+  INV-0001  API credits - November  2.50 tUSD8  order 0xd132f3d4eaf42c399fc9616959334fa59cbb5f43e313847e0a135d85db01c001
+  INV-0002  GPU minutes bundle  4.25 tUSD8  order 0x53d997e48c42d771f2d06966a903cd7d5ca018b218f9cac47487a3ae2c51aecd
+  INV-0003  Storage plan - December  1.75 tUSD8  order 0x6443ab7f638290a42c5dbd76ddb0a325f040fe3b7093dcbda890d666292dec23
+  INV-0004  Design review session  3.00 tUSD8  order 0x40a831f7502be7cd3cd4abb6690afaaee04e46328dd97d656acb77cdb51da8c0
+Paying...
+  INV-0001: buyer signed 2.50 tUSD8 off-chain; relayer tx 0x50f5e2daf70bced730acec5d2adca6834671fae4fc555888f537c88ee2d2594f -> success (block 4312907)
+  INV-0002: buyer signed 4.25 tUSD8 off-chain; relayer tx 0xa4cd25dc62ba40842ca5492d76c0e0d0c80d9abe14c505e991ebd5462086acce -> success (block 4312908)
+  INV-0003: buyer signed 1.75 tUSD8 off-chain; relayer tx 0x4d8182f6005a033b04efe6331f8062ae121873a5c0b6454d1ce2660823d6b24a -> success (block 4312909)
+  INV-0004: SHORT-PAID 1.00 of 3.00 tUSD8 via pay() tx 0x314d66db4c02aa63dba7d589f6fe9eb783c9c50001e728618a70a74c016ea265 -> success (block 4312911)
+Reconciling: scanning Paid events from block 4312903 to 4312911 in <=1000-block chunks...
+Found 4 Paid event(s) on this Checkout.
+  INV-0001  API credits - November  expected 2.50  paid 2.5 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312907, tx 0x50f5e2daf70bced730acec5d2adca6834671fae4fc555888f537c88ee2d2594f) -> SETTLED
+  INV-0002  GPU minutes bundle  expected 4.25  paid 4.25 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312908, tx 0xa4cd25dc62ba40842ca5492d76c0e0d0c80d9abe14c505e991ebd5462086acce) -> SETTLED
+  INV-0003  Storage plan - December  expected 1.75  paid 1.75 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312909, tx 0x4d8182f6005a033b04efe6331f8062ae121873a5c0b6454d1ce2660823d6b24a) -> SETTLED
+  INV-0004  Design review session  expected 3.00  paid 1 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312911, tx 0x314d66db4c02aa63dba7d589f6fe9eb783c9c50001e728618a70a74c016ea265) -> AMOUNT_MISMATCH (isPaid=true but NOT settled)
+Settled total: 8.5 tUSD8 across 3 invoice(s).

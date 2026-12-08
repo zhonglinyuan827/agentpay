@@ -1,0 +1,32 @@
+AgentPay on chain 440050 via http://127.0.0.1:8555
+Checkout 0x5b0f0b3EBf02356880500BE139B76C3dCD3CcDaA | token 0x456569838f1d43009A91ebA4263147Afd7233483 | merchant 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 | Relayer 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer tUSD8 balance: 100
+Invoices issued:
+  INV-0001  API credits - November  2.50 tUSD8  order 0xd94eaa4b98f4dbe0f37165dd5f3125365232f590e4ba635557861ad978d06cb3
+  INV-0002  GPU minutes bundle  4.25 tUSD8  order 0x034293aad5363331a07bbd869808fef490c6f29b85aa2adfdc7e5136a81b8b43
+  INV-0003  Storage plan - December  1.75 tUSD8  order 0xad39c2bf7098611de4b697398cd07c8c2a8961ab65da88d346f0f833bb48860d
+  INV-0004  Design review session  3.00 tUSD8  order 0x0cb0a2f8c01d701820217ef3231fe587c7c6a0f744f4cf0d8834111bcac26660
+Paying...
+  INV-0001: buyer signed 2.50 tUSD8 off-chain; relayer tx 0xaffe70b44a1b90aea0293c7b6b5efc5fb44eba962a07646ecc078e9d72099bc1 -> success (block 4312907)
+  INV-0002: buyer signed 4.25 tUSD8 off-chain; relayer tx 0x89ab06e6db7ca1ff85cb15fc3236c6d9480acdc137d1f05dffa974331f41b6e1 -> success (block 4312908)
+  INV-0003: buyer signed 1.75 tUSD8 off-chain; relayer tx 0xd2779345cfdc98330c5e6e492d1bc63eca32cfa739249b3fbb6ff0b7154f259b -> success (block 4312909)
+  INV-0004: SHORT-PAID 1.00 of 3.00 tUSD8 via pay() tx 0x9ef95e0c5c38ea4673f782d093bb1370c3f84cad5742c0c11aca1d834396d8e4 -> success (block 4312911)
+Reconciling: scanning Paid events from block 4312903 to 4312909 in <=1000-block chunks...
+Found 3 Paid event(s) on this Checkout.
+  INV-0001  API credits - November  expected 2.50  paid 2.5 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312907, tx 0xaffe70b44a1b90aea0293c7b6b5efc5fb44eba962a07646ecc078e9d72099bc1) -> SETTLED
+  INV-0002  GPU minutes bundle  expected 4.25  paid 4.25 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312908, tx 0x89ab06e6db7ca1ff85cb15fc3236c6d9480acdc137d1f05dffa974331f41b6e1) -> SETTLED
+  INV-0003  Storage plan - December  expected 1.75  paid 1.75 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312909, tx 0xd2779345cfdc98330c5e6e492d1bc63eca32cfa739249b3fbb6ff0b7154f259b) -> SETTLED
+  INV-0004  Design review session  expected 3.00  -> UNPAID (no Paid event)
+Settled total: 8.5 tUSD8 across 3 invoice(s).
+AgentPay on chain 440050 via http://127.0.0.1:8555
+Checkout 0x5b0f0b3EBf02356880500BE139B76C3dCD3CcDaA | token 0x456569838f1d43009A91ebA4263147Afd7233483 | merchant 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 | Relayer 0x4AB04913cDa474C7fe71E2cddd1fccE4315251A9
+Buyer tUSD8 balance: 90.5
+Reconciling: scanning Paid events from block 4312903 to 4312911 in <=1000-block chunks...
+Found 4 Paid event(s) on this Checkout.
+  INV-0001  API credits - November  expected 2.50  paid 2.5 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312907, tx 0xaffe70b44a1b90aea0293c7b6b5efc5fb44eba962a07646ecc078e9d72099bc1) -> SETTLED
+  INV-0002  GPU minutes bundle  expected 4.25  paid 4.25 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312908, tx 0x89ab06e6db7ca1ff85cb15fc3236c6d9480acdc137d1f05dffa974331f41b6e1) -> SETTLED
+  INV-0003  Storage plan - December  expected 1.75  paid 1.75 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312909, tx 0xd2779345cfdc98330c5e6e492d1bc63eca32cfa739249b3fbb6ff0b7154f259b) -> SETTLED
+  INV-0004  Design review session  expected 3.00  paid 1 by 0x73B885921989A947F4b8ACa4563c33fC6DF96Cf9 (block 4312911, tx 0x9ef95e0c5c38ea4673f782d093bb1370c3f84cad5742c0c11aca1d834396d8e4) -> AMOUNT_MISMATCH (isPaid=true but NOT settled)
+Settled total: 8.5 tUSD8 across 3 invoice(s).
